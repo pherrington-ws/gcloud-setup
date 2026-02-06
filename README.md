@@ -32,12 +32,25 @@ After installation, the installer will automatically run `gcloud init`:
 
 ## Verification
 
-After installation, verify the setup:
+After installation, verify the setup using the automated script:
+
+```powershell
+.\verify-setup.ps1
+```
+
+Or manually check:
 
 ```bash
 gcloud --version
 bq version
 ```
+
+The verification script will check:
+- gcloud installation and version
+- BigQuery CLI (bq) installation
+- Authentication status
+- Current project configuration
+- Default region/zone settings
 
 ## Common Commands
 
